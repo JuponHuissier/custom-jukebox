@@ -1,0 +1,20 @@
+.pack-info-container {
+    display: grid;
+    grid-template-areas: 
+    "picture name"
+    "picture description";
+}
+
+.pack-info-container div.pack-icon{
+    grid-area: picture;
+    aspect-ratio: 1 /1;
+    max-width: 50%;
+}
+
+.pack-info-container div.pack-name {
+    grid-area: name;
+}
+
+.pack-info-container div.description {
+   grid-area: description;
+}

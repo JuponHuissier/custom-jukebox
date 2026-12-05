@@ -1,0 +1,48 @@
+:root {
+    --background-color :    #252422;
+    --div-color :           #403D39;
+    --text-color :          #FFFCF2;
+    --grey-text-color :     #CCC5B9;
+    --highlight-color :     #EB5E28;
+}
+
+html, body {
+   margin: 0px;
+   height: 100%;
+   width: 100%;
+}
+
+.main-container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "info-text version"
+    "disc disc"
+    "footer footer";
+  grid-template-columns: 3fr 1fr;
+  grid-template-rows: 1fr 2fr 5fr;
+  background-color: var(--background-color);
+  gap : 1rem;
+  padding: 0.5vw;
+  color: var(--text-color) ;
+  height: 100%;
+}
+
+.main-container div {
+  background-color: var(--div-color);
+  padding: 2vw;
+}
+
+.main-container div.header {
+  grid-area: header;
+  text-align: center;
+}
+
+.main-container div.disc-space {
+    grid-area: disc;
+}
+
+.main-container div.footer {
+  grid-area: footer;
+  text-align: center;  
+}
