@@ -1,9 +1,15 @@
+@import url('satoshi.css');
+
 :root {
     --background-color :    #252422;
     --div-color :           #403D39;
     --text-color :          #FFFCF2;
     --grey-text-color :     #CCC5B9;
     --highlight-color :     #EB5E28;
+}
+
+* {
+  font-family: Satoshi-Regular;
 }
 
 html, body {
@@ -19,7 +25,7 @@ html, body {
     "info-text version"
     "disc disc"
     "footer footer";
-  grid-template-columns: 3fr 1fr;
+  grid-template-columns: 6fr 1fr;
   grid-template-rows: 1fr 2fr 5fr;
   background-color: var(--background-color);
   gap : 1rem;

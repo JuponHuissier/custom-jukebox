@@ -1,3 +1,5 @@
+@import url('satoshi.css');
+
 .pack-info-container {
     display: grid;
     grid-template-areas: 
@@ -17,4 +19,71 @@
 
 .pack-info-container div.description {
    grid-area: description;
+}
+
+.pack-text-input {
+    border: none;
+    border-bottom: solid var(--background-color) ;
+    width: 100%;
+    resize: none;
+    background: none;
+    color: var(--text-color);
+    font-size: large;
+}
+
+.pack-text-input:focus {
+    outline: none;
+    border: none;
+    box-shadow: 0 1px 0 0 var(--highlight-color);
+}
+
+.pack-icon {
+    display: inline-block;
+    width: 100%;
+    position: relative;
+}
+
+.pack-icon::after {
+  padding-top: 100%;
+  display: block;
+  content: '';
+}
+
+.content {
+  position: absolute;
+  top: 0; bottom: 0; right: 0; left: 0;
+  outline: thin dashed var(--highlight-color);
+}
+
+.image-label {
+    width: 100%;
+    height: 100%;
+    font-size: small;
+    text-align: center;
+}
+#img-view{
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-size: 100% 100%;
+    image-rendering: pixelated;
+}
+
+.version-label {
+    border: none;
+    width: 100%;
+    resize: none;
+    background: none;
+    color: var(--text-color);
+    font-size: large;
+}
+.version-option{
+    background-color: var(--div-color);
+    transition: 0.4s;
+}
+
+select,
+select option,
+select optgroup {
+    font-family: "Satoshi-Regular", sans-serif;
 }

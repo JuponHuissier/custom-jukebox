@@ -16,22 +16,51 @@
         <div id = "info-screen"> 
             <div class = "pack-info-container">
                 <div id = "pack-icon" class = "pack-icon">
-                    Pack Icon
+                    <label for="pack-icon-input" class="image-label content" id = "pack-icon-drop-zone">
+                        <input type="file" id="pack-icon-input" name="pack-icon-input" accept="image/png" hidden>
+                        <div id="img-view">
+                            <img src ="images/default_jukebox_pack_image.png">
+                            <p>Drag and drop or click here<br>to upload image</br></p>
+                        </div>
+                    </label>
                 </div>
                 <div id = "pack-name" class = "pack-name">
-                    Pack name
+                    <input type="text" id="packTitle" name="packTitle" value="Title" class="pack-text-input" />
                 </div>
                 <div id = "pack-description" class = "pack-description">
-                    Pack description
+                    <textarea id="packDescription" name="packDescription" rows="2" cols="65" class="pack-text-input">Pack made using \n§ehttps://juponhuissier.github.io/custom-jukebox/</textarea>
                 </div>
             </div>
         </div>
-        <div id = "version selector">
-            version
+        <div id = "version selector" class = "version-select">
+            <label for = "version" class="version-label">Select a version :</label>
+            <select name = "version" id = "version" class="pack-text-input">
+                <optgroup label="26.x" class="version-option">
+                    <option value = "26.4" class="version-option">26.4</option>
+                    <option value = "26.3" class="version-option">26.3</option>
+                    <option value = "26.2" class="version-option">26.2</option>
+                    <option value = "26.1" class="version-option">26.1</option>
+                </optgroup>
+                <optgroup label="1.21.x" class="version-option">
+                    <option value = "1.21.11" class="version-option">1.21.11</option>
+                    <option value = "1.21.10" class="version-option">1.21.10</option>
+                    <option value = "1.21.9" class="version-option">1.21.9</option>
+                    <option value = "1.21.8" class="version-option">1.21.8</option>
+                    <option value = "1.21.7" class="version-option">1.21.7</option>
+                    <option value = "1.21.6" class="version-option">1.21.6</option>
+                    <option value = "1.21.5" class="version-option">1.21.5</option>
+                    <option value = "1.21.4" class="version-option">1.21.4</option>
+                    <option value = "1.21.3" class="version-option">1.21.3</option>
+                    <option value = "1.21.2" class="version-option">1.21.2</option>
+                    <option value = "1.21.1" class="version-option">1.21.1</option>
+                </optgroup>
+            </select>
         </div>
         <div id = "disc-space" class = "disc-space">
             this is for disc-space
         </div>
     </div>
+<script src = "scripts/image.preview.js"></script>
+<script src ="scripts/jszip.min.js"></script>
 </body>
 </html>
