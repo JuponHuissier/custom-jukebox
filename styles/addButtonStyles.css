@@ -1,0 +1,20 @@
+#add-button{
+    grid-area: "add-button";
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    padding: 0;
+    width: 90%;
+    height: 100%;
+}
+#add-develop-button{
+    border-left: thin dashed var(--highlight-color);
+}
+
+#song-drop-zone{
+    visibility: hidden;
+    width: 25vw;
+}
+
+.other-button{
+    padding: 2vw;
+}

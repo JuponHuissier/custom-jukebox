@@ -1,0 +1,47 @@
+#disc-space {
+    display: grid;
+    gap: 1rem;
+    background-color: var(--background-color);
+    border: solid 0.6rem var(--background-color);
+    padding: 0;
+    height: max-content;
+}
+
+#disc-space p{
+    margin: 0;
+}
+
+
+.song{
+    display: grid;
+    grid-template-areas: 
+    "image title options"
+    "image author options"
+    "option-bar . .";
+    grid-template-columns: 3fr 3fr 1fr;
+
+}
+
+.song div{
+    padding : 0;
+}
+.song .song-image {
+    grid-area: image;
+}
+
+.song .song-title {
+    grid-area: title;
+}
+
+.song .song-author {
+    grid-area: author;
+}
+
+.song .song-options {
+    grid-area: options;
+    outline: thin dashed var(--highlight-color);
+}
+
+.song .option-bar {
+    grid-area: option-bar;
+}

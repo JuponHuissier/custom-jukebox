@@ -36,16 +36,16 @@ window.addEventListener("dragover", (e) => {
 
 
 
-function displayImages(files) {
+function displayImages(files, previewDiv) {
   for (const file of files) {
     if (file.type.startsWith("image/")) {
 
         let imgLink = URL.createObjectURL(file);
-        preview.style.backgroundImage = `url(${imgLink})`
-        preview.textContent = "";
+        previewDiv.style.backgroundImage = `url(${imgLink})`
+        previewDiv.textContent = "";
     //   li.appendChild(img);
     //   li.appendChild(document.createTextNode(file.name));
-    //   preview.appendChild(li);
+    //   previewDiv.appendChild(li);
 
     console.log("File has been uploaded to change icon");
     }
@@ -57,9 +57,9 @@ function dropHandler(ev) {
   const files = [...ev.dataTransfer.items]
     .map((item) => item.getAsFile())
     .filter((file) => file);
-  displayImages(files);
+  displayImages(files, preview);
 }
 const fileInput = document.getElementById("pack-icon-input");
 fileInput.addEventListener("change", (e) => {
-  displayImages(e.target.files);
+  displayImages(e.target.files, preview);
 });

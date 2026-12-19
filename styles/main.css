@@ -26,12 +26,11 @@ html, body {
     "disc disc"
     "footer footer";
   grid-template-columns: 6fr 1fr;
-  grid-template-rows: 1fr 2fr 5fr;
   background-color: var(--background-color);
   gap : 1rem;
   padding: 0.5vw;
   color: var(--text-color) ;
-  height: 100%;
+  height: max-content;
 }
 
 .main-container div {
@@ -51,4 +50,24 @@ html, body {
 .main-container div.footer {
   grid-area: footer;
   text-align: center;  
+  display: grid;
+  grid-template-areas: "add-button" "file-upload" "import-button" "download-button";
+  grid-template-columns: 1fr 4fr 1fr 1fr;
+  place-items: center;
+}
+
+.footer-item{
+    border: thin dashed var(--highlight-color);
+    min-height: 0;
+}
+
+button {
+  background-color: var(--div-color);
+  color: var(--text-color);
+  border: none;
+  padding: 0;
+}
+
+button:hover{
+  background-color: var(--highlight-color);
 }

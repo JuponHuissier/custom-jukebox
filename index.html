@@ -7,6 +7,8 @@
     <link rel="icon" type="image/x-icon" href="images/Jukebox.png">
     <link rel="stylesheet" href="styles/main.css">
     <link rel="stylesheet" href="styles/pack_info.css">
+    <link rel="stylesheet" href="styles/addButtonStyles.css">
+    <link rel="stylesheet" href="styles/songlist.css">
 </head>
 <body>
     <div class = "main-container">
@@ -36,8 +38,8 @@
             <label for = "version" class="version-label">Select a version :</label>
             <select name = "version" id = "version" class="pack-text-input">
                 <optgroup label="26.x" class="version-option">
-                    <option value = "26.4" class="version-option">26.4</option>
-                    <option value = "26.3" class="version-option">26.3</option>
+                    <option value = "26.4" class="version-option" selected="selected">26.4</option>
+                    <option value = "26.3" class="version-option" >26.3</option>
                     <option value = "26.2" class="version-option">26.2</option>
                     <option value = "26.1" class="version-option">26.1</option>
                 </optgroup>
@@ -57,10 +59,36 @@
             </select>
         </div>
         <div id = "disc-space" class = "disc-space">
-            this is for disc-space
+            <p>discs</p>
+            <div class = "song">
+                <div class = "song-image">Image</div>
+                <div class = "song-title">title</div>
+                <div class = "song-author">Author</div>
+                <button class = "song-options">...</button>
+                <div class = "option-bar"> things</div>
+            </div>
+            <div class = "song">
+                <div class = "song-image">Image</div>
+                <div class = "song-title">title</div>
+                <div class = "song-author">Author</div>
+                <button class = "song-options">...</button>
+                <div class = "option-bar"> things</div>
+            </div>
+        </div>
+        <div class = "footer">
+            <div class = "add-button footer-item" id = "add-button">
+                <button type="button" class = "add-button-item" id = "add-function-button" onclick="AddSong()">Add Song</button>
+                <button type="button" class = "add-button-item" id = "add-develop-button" onclick="ToggleDropZone()">:</button>
+            </div>
+            <div id = "song-drop-zone" class = "song-drop-zone footer-item">
+                this is a dropzone
+            </div>
+            <button type="button" class = "add-button-item footer-item other-button" id = "import-pack-button" onclick="ImportPack()">Import</button>
+            <button type="button" class = "add-button-item footer-item other-button" id = "download-pack-button" onclick="DownloadPack()">Download</button>
         </div>
     </div>
 <script src = "scripts/image.preview.js"></script>
 <script src ="scripts/jszip.min.js"></script>
+<script src ="scripts/dropzone.js"></script>
 </body>
 </html>
