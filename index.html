@@ -60,19 +60,12 @@
         </div>
         <div id = "disc-space" class = "disc-space">
             <p>discs</p>
-            <div class = "song">
+            <div class = "song" id = "song_0">
                 <div class = "song-image">Image</div>
                 <div class = "song-title">title</div>
                 <div class = "song-author">Author</div>
-                <button class = "song-options">...</button>
-                <div class = "option-bar"> things</div>
-            </div>
-            <div class = "song">
-                <div class = "song-image">Image</div>
-                <div class = "song-title">title</div>
-                <div class = "song-author">Author</div>
-                <button class = "song-options">...</button>
-                <div class = "option-bar"> things</div>
+                <button class = "song-options" onclick="ToggleSongOption('song_0')">...</button>
+                <div class="option-bar" id="song_0_options" data-visible="false">things</div>
             </div>
         </div>
         <div class = "footer">
@@ -90,5 +83,6 @@
 <script src = "scripts/image.preview.js"></script>
 <script src ="scripts/jszip.min.js"></script>
 <script src ="scripts/dropzone.js"></script>
+<script src ="scripts/songmanagement.js"></script>
 </body>
 </html>

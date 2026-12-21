@@ -45,3 +45,11 @@
 .song .option-bar {
     grid-area: option-bar;
 }
+
+.song .option-bar {
+    display: none;
+}
+
+.song .option-bar.visible {
+    display: block;
+}
