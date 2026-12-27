@@ -1,0 +1,26 @@
+.song-img-view {
+    min-height: 64px;
+    height: 100%;
+    width: auto;
+    aspect-ratio: 1;
+    display: inline-block;
+    background-size:cover;
+}
+
+
+.song-text {
+    outline: none;
+    border: none;
+    border-bottom: solid var(--background-color) ;
+    width: 80%;
+    resize: none;
+    background: none;
+    color: var(--text-color);
+    font-size: large;
+}
+
+.song-text:focus {
+    outline: none;
+    border: none;
+    border-bottom: solid var(--highlight-color) ;
+}

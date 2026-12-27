@@ -34,7 +34,7 @@
 .pack-text-input:focus {
     outline: none;
     border: none;
-    box-shadow: 0 1px 0 0 var(--highlight-color);
+    border-bottom: solid var(--highlight-color) ;
 }
 
 .pack-icon {

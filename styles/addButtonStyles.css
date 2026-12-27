@@ -1,5 +1,4 @@
 #add-button{
-    grid-area: "add-button";
     display: grid;
     grid-template-columns: 4fr 1fr;
     padding: 0;

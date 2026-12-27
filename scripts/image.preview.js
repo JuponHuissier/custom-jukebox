@@ -47,7 +47,7 @@ function displayImages(files, previewDiv) {
     //   li.appendChild(document.createTextNode(file.name));
     //   previewDiv.appendChild(li);
 
-    console.log("File has been uploaded to change icon");
+    //console.log("File has been uploaded to change icon");
     }
   }
 }
@@ -63,3 +63,10 @@ const fileInput = document.getElementById("pack-icon-input");
 fileInput.addEventListener("change", (e) => {
   displayImages(e.target.files, preview);
 });
+
+function songImgHandler(ev, songID){
+  //console.log("handling song")
+  const imgFile = ev.target.files;
+  const preview_div = document.getElementById(`song_${songID}-img-view`)
+  displayImages(imgFile, preview_div);
+}
